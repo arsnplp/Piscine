@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aqua Prestige — Constructeur de Piscines</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-icon">◈</span>
+        <span>Aqua <strong>Prestige</strong></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#catalogue">Catalogue</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav">Devis gratuit</a>
+      <button class="burger" id="burger">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Constructeur de piscines depuis 1998</p>
+      <h1>L'élégance de l'eau,<br /><em>chez vous.</em></h1>
+      <p class="hero-sub">Nous concevons des piscines sur mesure alliant esthétique raffinée, durabilité et savoir-faire artisanal. Chaque projet est unique, comme vous.</p>
+      <div class="hero-cta">
+        <a href="#catalogue" class="btn-primary">Découvrir nos modèles</a>
+        <a href="#contact" class="btn-outline">Prendre rendez-vous</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Défiler</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- CHIFFRES -->
+  <section id="chiffres">
+    <div class="container">
+      <div class="stat">
+        <span class="stat-num">+1 200</span>
+        <span class="stat-label">Piscines construites</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">28 ans</span>
+        <span class="stat-label">D'expérience</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">98 %</span>
+        <span class="stat-label">Clients satisfaits</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">10 ans</span>
+        <span class="stat-label">De garantie</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Notre expertise</p>
+        <h2>Un accompagnement complet,<br />de la conception à la livraison</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🏗️</div>
+          <h3>Construction neuve</h3>
+          <p>De l'étude de terrain à la mise en eau, nous gérons l'intégralité de votre projet avec précision et rigueur.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✏️</div>
+          <h3>Conception sur mesure</h3>
+          <p>Nos architectes paysagistes créent des espaces aquatiques personnalisés adaptés à votre terrain et vos envies.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔧</div>
+          <h3>Rénovation & Renovation</h3>
+          <p>Redonnez vie à votre ancienne piscine grâce à nos solutions de rénovation complète ou partielle.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🌿</div>
+          <h3>Aménagement paysager</h3>
+          <p>Terrasses, plages de piscine, éclairages, végétation — nous créons un environnement cohérent et harmonieux.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚙️</div>
+          <h3>Entretien & SAV</h3>
+          <p>Nos techniciens assurent le suivi régulier de votre installation pour une eau parfaite toute l'année.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💡</div>
+          <h3>Domotique & Automatisme</h3>
+          <p>Contrôlez votre piscine depuis votre smartphone : chauffage, éclairage, volet roulant et traitement de l'eau.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISUALISEUR IA -->
+  <section id="visualiseur">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Technologie exclusive</p>
+        <h2>Visualisez votre piscine<br /><em>dans votre jardin</em></h2>
+        <p class="viz-intro">Déposez une photo de votre jardin, choisissez votre modèle — notre IA génère en quelques secondes un rendu photoréaliste de votre future piscine.</p>
+      </div>
+
+      <div class="viz-wrapper">
+
+        <!-- ÉTAPE 1 : Upload -->
+        <div class="viz-step" id="step-upload">
+          <div class="viz-step-header">
+            <span class="viz-num">1</span>
+            <h3>Votre jardin</h3>
+          </div>
+          <div class="upload-zone" id="uploadZone">
+            <input type="file" id="fileInput" accept="image/*" hidden />
+            <div class="upload-placeholder" id="uploadPlaceholder">
+              <div class="upload-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="rgba(26,74,122,0.1)"/><path d="M24 14v14M24 14l-5 5M24 14l5 5" stroke="#1a4a7a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 34h24" stroke="#1a4a7a" stroke-width="2.5" stroke-linecap="round"/></svg>
+              </div>
+              <p class="upload-label">Glissez une photo ou <span>cliquez pour parcourir</span></p>
+              <p class="upload-hint">JPG, PNG — Max 10 Mo</p>
+            </div>
+            <img id="uploadPreview" class="upload-preview" src="" alt="Aperçu" style="display:none" />
+            <button class="upload-change" id="uploadChange" style="display:none">Changer la photo</button>
+          </div>
+        </div>
+
+        <!-- ÉTAPE 2 : Sélection modèle -->
+        <div class="viz-step" id="step-model">
+          <div class="viz-step-header">
+            <span class="viz-num">2</span>
+            <h3>Choisissez votre modèle</h3>
+          </div>
+          <div class="model-select-grid">
+            <div class="model-opt" data-model="La Méditerranée" data-img="image/ChatGPT Image 30 avr. 2026, 06_43_17.png">
+              <div class="model-opt-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_43_17.png')"></div>
+              <span>La Méditerranée</span>
+            </div>
+            <div class="model-opt" data-model="Le Jardin Secret" data-img="image/ChatGPT Image 30 avr. 2026, 06_43_01.png">
+              <div class="model-opt-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_43_01.png')"></div>
+              <span>Le Jardin Secret</span>
+            </div>
+            <div class="model-opt" data-model="La Contemporaine" data-img="image/ChatGPT Image 30 avr. 2026, 06_43_53.png">
+              <div class="model-opt-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_43_53.png')"></div>
+              <span>La Contemporaine</span>
+            </div>
+            <div class="model-opt" data-model="La Naturelle" data-img="image/ChatGPT Image 30 avr. 2026, 06_44_39.png">
+              <div class="model-opt-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_44_39.png')"></div>
+              <span>La Naturelle</span>
+            </div>
+            <div class="model-opt" data-model="L'Arrondie" data-img="image/ChatGPT Image 30 avr. 2026, 06_45_31.png">
+              <div class="model-opt-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_45_31.png')"></div>
+              <span>L'Arrondie</span>
+            </div>
+            <div class="model-opt" data-model="L'Infinity Sky" data-img="image/ChatGPT Image 30 avr. 2026, 06_46_22.png">
+              <div class="model-opt-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_46_22.png')"></div>
+              <span>L'Infinity Sky</span>
+            </div>
+            <div class="model-opt" data-model="La Familiale" data-img="image/ChatGPT Image 30 avr. 2026, 06_47_21.png">
+              <div class="model-opt-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_47_21.png')"></div>
+              <span>La Familiale</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BOUTON GÉNÉRER -->
+        <div class="viz-generate">
+          <button class="btn-generate" id="btnGenerate" disabled>
+            <span class="btn-gen-icon">✦</span>
+            Générer ma visualisation
+          </button>
+          <p class="viz-notice" id="vizNotice">Déposez une photo et choisissez un modèle pour commencer</p>
+        </div>
+
+      </div><!-- .viz-wrapper -->
+
+      <!-- RÉSULTAT -->
+      <div class="viz-result" id="vizResult" style="display:none">
+
+        <!-- Loader -->
+        <div class="viz-loader" id="vizLoader">
+          <div class="loader-ring"></div>
+          <div class="loader-steps">
+            <p class="loader-step active" id="ls1">Analyse de votre jardin en cours…</p>
+            <p class="loader-step" id="ls2">Intégration du modèle de piscine…</p>
+            <p class="loader-step" id="ls3">Rendu photoréaliste haute fidélité…</p>
+            <p class="loader-step" id="ls4">Finalisation et ajustements réalistes…</p>
+          </div>
+        </div>
+
+        <!-- Image résultat -->
+        <div class="viz-output" id="vizOutput" style="display:none">
+          <div class="viz-output-label">
+            <span class="output-badge">✦ Visualisation générée</span>
+            <span class="output-model" id="outputModelName"></span>
+          </div>
+          <div class="viz-canvas-wrap">
+            <canvas id="vizCanvas"></canvas>
+            <div class="viz-watermark">Aperçu · Aqua Prestige IA</div>
+          </div>
+          <div class="viz-output-actions">
+            <button class="btn-cta-result" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+              🎯 Je veux cette piscine — Demander un devis
+            </button>
+            <button class="btn-download" id="btnDownload">⬇ Télécharger l'image</button>
+            <button class="btn-restart" id="btnRestart">↩ Réessayer</button>
+          </div>
+          <p class="viz-disclaimer">Image générée par IA · Rendu fourni à titre indicatif · Les dimensions réelles sont définies avec votre conseiller.</p>
+        </div>
+
+      </div><!-- .viz-result -->
+
+    </div>
+  </section>
+
+  <!-- CATALOGUE -->
+  <section id="catalogue">
+    <div class="container">
+      <div class="section-header light">
+        <p class="section-tag">Nos modèles</p>
+        <h2>Un catalogue de 7 piscines<br />d'exception</h2>
+        <p class="section-sub">Chaque modèle peut être personnalisé en taille, finition et équipements selon vos besoins.</p>
+      </div>
+      <div class="catalogue-grid">
+
+        <div class="pool-card">
+          <div class="pool-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_43_17.png')">
+            <div class="pool-badge new">Nouveau</div>
+          </div>
+          <div class="pool-info">
+            <div class="pool-top">
+              <span class="pool-ref">AP-02</span>
+              <span class="pool-price">À partir de 35 000 €</span>
+            </div>
+            <h3>La Méditerranée</h3>
+            <p>Débordement sur un côté avec revêtement en carrelage naturel ivoire. Un effet miroir saisissant au coucher du soleil.</p>
+            <ul class="pool-specs">
+              <li><span>Dimensions</span><strong>12 × 5 m</strong></li>
+              <li><span>Profondeur</span><strong>1,40 m</strong></li>
+              <li><span>Structure</span><strong>Béton armé</strong></li>
+            </ul>
+            <a href="#contact" class="btn-pool">Demander un devis</a>
+          </div>
+        </div>
+
+        <div class="pool-card">
+          <div class="pool-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_43_01.png')">
+          </div>
+          <div class="pool-info">
+            <div class="pool-top">
+              <span class="pool-ref">AP-03</span>
+              <span class="pool-price">À partir de 22 000 €</span>
+            </div>
+            <h3>Le Jardin Secret</h3>
+            <p>Format compact idéal pour les petits jardins urbains. Coque polyester monobloc, installation rapide en 5 jours.</p>
+            <ul class="pool-specs">
+              <li><span>Dimensions</span><strong>8 × 4 m</strong></li>
+              <li><span>Profondeur</span><strong>1,50 m</strong></li>
+              <li><span>Structure</span><strong>Coque polyester</strong></li>
+            </ul>
+            <a href="#contact" class="btn-pool">Demander un devis</a>
+          </div>
+        </div>
+
+        <div class="pool-card">
+          <div class="pool-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_43_53.png')">
+          </div>
+          <div class="pool-info">
+            <div class="pool-top">
+              <span class="pool-ref">AP-05</span>
+              <span class="pool-price">À partir de 18 500 €</span>
+            </div>
+            <h3>La Contemporaine</h3>
+            <p>Lignes épurées et géométriques, revêtement gris anthracite mat pour un rendu ultra-moderne et minimaliste.</p>
+            <ul class="pool-specs">
+              <li><span>Dimensions</span><strong>9 × 4 m</strong></li>
+              <li><span>Profondeur</span><strong>1,50 m</strong></li>
+              <li><span>Structure</span><strong>Coque polyester</strong></li>
+            </ul>
+            <a href="#contact" class="btn-pool">Demander un devis</a>
+          </div>
+        </div>
+
+        <div class="pool-card">
+          <div class="pool-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_44_39.png')">
+            <div class="pool-badge eco">Éco</div>
+          </div>
+          <div class="pool-info">
+            <div class="pool-top">
+              <span class="pool-ref">AP-06</span>
+              <span class="pool-price">À partir de 32 000 €</span>
+            </div>
+            <h3>La Naturelle</h3>
+            <p>Piscine biologique à filtration naturelle par lagunage. Zéro chlore, zéro produit chimique, 100 % écologique.</p>
+            <ul class="pool-specs">
+              <li><span>Dimensions</span><strong>12 × 6 m</strong></li>
+              <li><span>Profondeur</span><strong>1,30 m</strong></li>
+              <li><span>Structure</span><strong>Béton projeté</strong></li>
+            </ul>
+            <a href="#contact" class="btn-pool">Demander un devis</a>
+          </div>
+        </div>
+
+        <div class="pool-card">
+          <div class="pool-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_45_31.png')">
+          </div>
+          <div class="pool-info">
+            <div class="pool-top">
+              <span class="pool-ref">AP-07</span>
+              <span class="pool-price">À partir de 24 000 €</span>
+            </div>
+            <h3>L'Arrondie</h3>
+            <p>Forme ovoïde apaisante avec marche d'entrée immergée et banquette bain de soleil intégrée côté plage.</p>
+            <ul class="pool-specs">
+              <li><span>Dimensions</span><strong>10 × 5 m</strong></li>
+              <li><span>Profondeur</span><strong>0,80 – 1,70 m</strong></li>
+              <li><span>Structure</span><strong>Coque polyester</strong></li>
+            </ul>
+            <a href="#contact" class="btn-pool">Demander un devis</a>
+          </div>
+        </div>
+
+        <div class="pool-card">
+          <div class="pool-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_46_22.png')">
+            <div class="pool-badge premium">Prestige</div>
+          </div>
+          <div class="pool-info">
+            <div class="pool-top">
+              <span class="pool-ref">AP-08</span>
+              <span class="pool-price">À partir de 72 000 €</span>
+            </div>
+            <h3>L'Infinity Sky</h3>
+            <p>Piscine à débordement intégrale en mosaïque nacrée, conçue pour les panoramas et terrasses en hauteur. L'eau se fond dans le ciel.</p>
+            <ul class="pool-specs">
+              <li><span>Dimensions</span><strong>14 × 5 m</strong></li>
+              <li><span>Profondeur</span><strong>1,50 m</strong></li>
+              <li><span>Structure</span><strong>Béton armé</strong></li>
+            </ul>
+            <a href="#contact" class="btn-pool">Demander un devis</a>
+          </div>
+        </div>
+
+        <div class="pool-card">
+          <div class="pool-img" style="background-image: url('image/ChatGPT Image 30 avr. 2026, 06_47_21.png')">
+            <div class="pool-badge">Famille</div>
+          </div>
+          <div class="pool-info">
+            <div class="pool-top">
+              <span class="pool-ref">AP-09</span>
+              <span class="pool-price">À partir de 26 000 €</span>
+            </div>
+            <h3>La Familiale</h3>
+            <p>Espace loisirs complet avec zone peu profonde enfants, toboggan optionnel et banquette immergée pour adultes.</p>
+            <ul class="pool-specs">
+              <li><span>Dimensions</span><strong>11 × 5,5 m</strong></li>
+              <li><span>Profondeur</span><strong>0,60 – 1,80 m</strong></li>
+              <li><span>Structure</span><strong>Béton projeté</strong></li>
+            </ul>
+            <a href="#contact" class="btn-pool">Demander un devis</a>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- REALISATIONS -->
+  <section id="realisations">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Nos réalisations</p>
+        <h2>Des projets qui parlent<br />d'eux-mêmes</h2>
+      </div>
+      <div class="real-grid">
+        <div class="real-item large" style="background-image: url('https://images.unsplash.com/photo-1759372945658-1e9f56e751bd?auto=format&fit=crop&w=1200&q=85')">
+          <div class="real-overlay">
+            <span>Villa Provençale — Aix-en-Provence</span>
+          </div>
+        </div>
+        <div class="real-item" style="background-image: url('https://images.unsplash.com/photo-1694967456313-80d6c3acab32?auto=format&fit=crop&w=800&q=80')">
+          <div class="real-overlay">
+            <span>Mas Languedocien — Montpellier</span>
+          </div>
+        </div>
+        <div class="real-item" style="background-image: url('https://images.unsplash.com/photo-1556314231-2f7d9c122691?auto=format&fit=crop&w=800&q=80')">
+          <div class="real-overlay">
+            <span>Résidence Moderne — Nice</span>
+          </div>
+        </div>
+        <div class="real-item" style="background-image: url('https://images.unsplash.com/photo-1758448756167-88dc934c58e4?auto=format&fit=crop&w=800&q=80')">
+          <div class="real-overlay">
+            <span>Bastide de luxe — Saint-Rémy</span>
+          </div>
+        </div>
+        <div class="real-item" style="background-image: url('https://images.unsplash.com/photo-1760564019101-c265521c08f9?auto=format&fit=crop&w=800&q=80')">
+          <div class="real-overlay">
+            <span>Villa contemporaine — Cannes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEMOIGNAGES -->
+  <section id="temoignages">
+    <div class="container">
+      <div class="section-header light">
+        <p class="section-tag">Avis clients</p>
+        <h2>Ce que disent nos clients</h2>
+      </div>
+      <div class="temoignages-grid">
+        <div class="temoignage">
+          <div class="stars">★★★★★</div>
+          <p>"Équipe très professionnelle, délais respectés à la lettre. Notre piscine Méditerranée est un vrai bijou. Nous la recommandons sans hésitation."</p>
+          <div class="client">
+            <div class="client-avatar">ML</div>
+            <div>
+              <strong>Marie &amp; Laurent D.</strong>
+              <span>Aix-en-Provence</span>
+            </div>
+          </div>
+        </div>
+        <div class="temoignage">
+          <div class="stars">★★★★★</div>
+          <p>"Du premier rendez-vous à la mise en eau, tout était parfait. Le suivi de chantier était exemplaire et le résultat dépasse nos attentes."</p>
+          <div class="client">
+            <div class="client-avatar">PT</div>
+            <div>
+              <strong>Philippe T.</strong>
+              <span>Marseille</span>
+            </div>
+          </div>
+        </div>
+        <div class="temoignage">
+          <div class="stars">★★★★★</div>
+          <p>"Nous avions un terrain complexe en pente. L'équipe a su trouver des solutions créatives pour notre piscine à débordement. Magnifique !"</p>
+          <div class="client">
+            <div class="client-avatar">SC</div>
+            <div>
+              <strong>Sophie C.</strong>
+              <span>Nice</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-wrap">
+      <div class="contact-left">
+        <p class="section-tag">Contact</p>
+        <h2>Votre projet commence ici</h2>
+        <p>Obtenez votre devis personnalisé gratuit. Un expert vous recontacte sous 24h pour une première consultation sans engagement.</p>
+        <div class="contact-infos">
+          <div class="contact-info-item">
+            <span class="ci-icon">📞</span>
+            <div>
+              <strong>Téléphone</strong>
+              <span>04 42 00 00 00</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <span>contact@aquaprestige.fr</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <strong>Adresse</strong>
+              <span>12 Avenue des Sources, 13100 Aix-en-Provence</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">🕐</span>
+            <div>
+              <strong>Horaires</strong>
+              <span>Lun–Ven : 8h30–18h00 | Sam : 9h–12h</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-right">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Prénom</label>
+              <input type="text" placeholder="Jean" required />
+            </div>
+            <div class="form-group">
+              <label>Nom</label>
+              <input type="text" placeholder="Dupont" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="jean.dupont@email.fr" required />
+          </div>
+          <div class="form-group">
+            <label>Téléphone</label>
+            <input type="tel" placeholder="06 00 00 00 00" />
+          </div>
+          <div class="form-group">
+            <label>Modèle souhaité</label>
+            <select>
+              <option value="">— Sélectionnez un modèle —</option>
+              <option>AP-02 · La Méditerranée</option>
+              <option>AP-03 · Le Jardin Secret</option>
+              <option>AP-05 · La Contemporaine</option>
+              <option>AP-06 · La Naturelle</option>
+              <option>AP-07 · L'Arrondie</option>
+              <option>AP-08 · L'Infinity Sky</option>
+              <option>AP-09 · La Familiale</option>
+              <option>Autre / Sur mesure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Votre message</label>
+            <textarea rows="4" placeholder="Décrivez votre projet, la surface de votre terrain, vos souhaits particuliers..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Envoyer ma demande de devis</button>
+          <div id="form-success" class="form-success" style="display:none">
+            ✅ Votre message a bien été envoyé. Nous vous recontacterons sous 24h.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="logo logo-footer">
+          <span class="logo-icon">◈</span>
+          <span>Aqua <strong>Prestige</strong></span>
+        </a>
+        <p>Constructeur de piscines haut de gamme depuis 1998. Basés en Provence, nous intervenons dans toute la région PACA.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#hero">Accueil</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#catalogue">Catalogue</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Nos modèles</h4>
+        <ul>
+          <li><a href="#catalogue">La Méditerranée</a></li>
+          <li><a href="#catalogue">Le Jardin Secret</a></li>
+          <li><a href="#catalogue">La Contemporaine</a></li>
+          <li><a href="#catalogue">L'Infinity Sky</a></li>
+          <li><a href="#catalogue">La Familiale</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Certifications</h4>
+        <ul>
+          <li>🏆 Qualipiscine RGE</li>
+          <li>✅ Artisan certifié CNDB</li>
+          <li>🔒 Garantie décennale</li>
+          <li>🌿 Label Piscine Verte</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Aqua Prestige — Tous droits réservés</span>
+      <span><a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
